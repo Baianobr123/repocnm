@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<addons>
+  <addon id="plugin.video.BHSXTREAM" version="1.2.1" name="Cine Mundo" provider-name="Bryan">
+    <requires>
+      <import addon="xbmc.python" version="3.0.0" />
+      <import addon="script.module.requests" optional="true" />
+    </requires>
+    <extension point="xbmc.python.pluginsource" library="addon.py">
+      <provides>video</provides>
+    </extension>
+    <extension point="xbmc.service" library="service.py" start="login" />
+    <extension point="xbmc.addon.metadata">
+      <summary lang="pt">Cine Mundo — listas Xtream para Kodi</summary>
+      <description lang="pt">Interface limpa com favoritos, EPG, cache, resume e reconexão. Versão 1.2.1.</description>
+      <platform>all</platform>
+      <assets>
+        <icon>IMGs/icon.png</icon>
+        <fanart>IMGs/fanart.png</fanart>
+      </assets>
+    </extension>
+  </addon>
+  <addon id="repository.cinemundo" name="Cine Mundo Repo" version="1.0.0" provider-name="Bryan">
+    <extension point="xbmc.addon.repository">
+      <dir>
+        <info compressed="false">https://raw.githubusercontent.com/SEU_USUARIO/SEU_REPO/main/repo/addons.xml</info>
+        <checksum>https://raw.githubusercontent.com/SEU_USUARIO/SEU_REPO/main/repo/addons.xml.md5</checksum>
+        <datadir zip="true">https://raw.githubusercontent.com/SEU_USUARIO/SEU_REPO/main/repo/</datadir>
+      </dir>
+    </extension>
+    <extension point="xbmc.addon.metadata">
+      <summary lang="pt">Repositório Cine Mundo</summary>
+      <description lang="pt">Instale e atualize o addon Cine Mundo pelo Kodi.</description>
+      <platform>all</platform>
+      <assets>
+        <icon>icon.png</icon>
+      </assets>
+    </extension>
+  </addon>
+</addons>

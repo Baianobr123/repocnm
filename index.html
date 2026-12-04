@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cine Mundo — Repositório Kodi</title>
+  <style>
+    :root {
+      --bg: #0f1115;
+      --card: #1a1d24;
+      --text: #e8eaed;
+      --muted: #9aa0a6;
+      --accent: #e53935;
+      --line: #2a2f3a;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, sans-serif;
+      background: radial-gradient(1200px 600px at 80% -10%, #3a1520 0%, var(--bg) 55%);
+      color: var(--text);
+      min-height: 100vh;
+      line-height: 1.5;
+    }
+    .wrap { max-width: 720px; margin: 0 auto; padding: 48px 20px 80px; }
+    h1 { font-size: 2rem; margin: 0 0 8px; letter-spacing: -0.02em; }
+    .sub { color: var(--muted); margin-bottom: 28px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 20px 22px;
+      margin-bottom: 16px;
+    }
+    .card h2 { margin: 0 0 10px; font-size: 1.1rem; }
+    .card p, .card li { color: var(--muted); }
+    .card ol { padding-left: 1.2rem; }
+    .card li { margin: 6px 0; }
+    a.btn {
+      display: inline-block;
+      background: var(--accent);
+      color: #fff;
+      text-decoration: none;
+      font-weight: 600;
+      padding: 12px 18px;
+      border-radius: 10px;
+      margin: 8px 8px 0 0;
+    }
+    a.btn.secondary {
+      background: transparent;
+      border: 1px solid var(--line);
+      color: var(--text);
+    }
+    code {
+      background: #0c0e12;
+      border: 1px solid var(--line);
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 0.9em;
+      color: #f0f0f0;
+      word-break: break-all;
+    }
+    .urlbox {
+      background: #0c0e12;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 12px;
+      margin-top: 10px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.85rem;
+      color: #cfd3da;
+      word-break: break-all;
+    }
+    footer { margin-top: 28px; color: var(--muted); font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Cine Mundo</h1>
+    <p class="sub">Repositório Kodi — instale uma vez e atualize pelo próprio app.</p>
+
+    <div class="card">
+      <h2>1. Baixar o repositório</h2>
+      <p>Instale este ZIP no Kodi (<strong>Add-ons → Instalar de um arquivo zip</strong>):</p>
+      <a class="btn" href="repo/repository.cinemundo/repository.cinemundo-1.0.0.zip">
+        Baixar repository.cinemundo
+      </a>
+      <a class="btn secondary" href="repo/plugin.video.BHSXTREAM/plugin.video.BHSXTREAM-1.2.1.zip">
+        Baixar addon direto (opcional)
+      </a>
+    </div>
+
+    <div class="card">
+      <h2>2. No Kodi</h2>
+      <ol>
+        <li>Permita fontes desconhecidas (Add-ons → Ícone do lado → Configurações).</li>
+        <li>Instale o ZIP do repositório.</li>
+        <li>Vá em <strong>Add-ons → Baixar → Cine Mundo Repo → Cine Mundo</strong>.</li>
+        <li>Depois, atualizações aparecem sozinhas quando publicarmos versão nova.</li>
+      </ol>
+    </div>
+
+    <div class="card">
+      <h2>3. Links do repositório (técnico)</h2>
+      <p>O addon do repositório usa estes endereços:</p>
+      <div class="urlbox" id="urls">
+        info: ./repo/addons.xml<br />
+        datadir: ./repo/
+      </div>
+      <p style="margin-top:12px">Se estiver no GitHub Pages, a página fica em:</p>
+      <div class="urlbox">https://SEU_USUARIO.github.io/SEU_REPO/</div>
+    </div>
+
+    <footer>
+      Cine Mundo Repo · hospede esta pasta no GitHub e ative GitHub Pages (branch main, pasta / root).
+    </footer>
+  </div>
+</body>
+</html>
